@@ -211,6 +211,11 @@ rest:
         value_template: "{{ value_json.locked }}"
         icon: mdi:car-door-lock
 
+      - name: "Škoda Lights on"
+        unique_id: skoda_car0_lights
+        value_template: "{{ value_json.lights }}"
+        icon: mdi:car-light-dimmed
+
       - name: "Škoda Is Home"
         unique_id: skoda_car0_is_home
         value_template: "{{ value_json.is_home }}"

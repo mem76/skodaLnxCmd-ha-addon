@@ -1,4 +1,12 @@
 # Changelog
+## 0.6.3 - 2026-11-29
+
+### Added
+- Add light sensor
+
+### Changed
+- Reduce log noise during network error.
+
 ## 0.6.2 - 2026-11-15
 
 ### Added
